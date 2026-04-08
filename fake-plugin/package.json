@@ -1,0 +1,8 @@
+{
+  "name": "fake-plugin",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./tui": "./src/tui/index.tsx"
+  }
+}
